@@ -14,8 +14,8 @@
 Reading and writing PNG, JPEG and other image files, changing pictures with filters, and the arithmetic on
 long rows of numbers that both need. This repository is for the three frameworks that do this.
 
-[GalapagOS](https://github.com/OpenGalapagOS/GalapagOS) is where the parts are put together and the
-version of each is pinned.
+The parts are put together, and the version of each is pinned, in a repository of GalapagOS that is not
+public yet.
 
 ## Status
 
